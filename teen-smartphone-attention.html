@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>手機、平板會讓青少年更難專心嗎？幾歲適合給手機？</title>
+  <meta name="description" content="手機和平板的使用與青少年專注力有什麼關係？整理注意力不足過動症與首支智慧型手機的研究，說明為什麼沒有通用的安全年齡，以及家長如何依聯絡需求、睡眠和使用習慣分階段開放。">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f5ef;
+      --paper: #fffefa;
+      --ink: #243430;
+      --muted: #415952;
+      --teal: #184f48;
+      --line: #ceddd5;
+      --green: #eaf3eb;
+      --blue: #ebf3f5;
+      --yellow: #fbf2df;
+      --focus: #174fa5;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 1.125rem/1.8 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC",
+        "PingFang TC", "Microsoft JhengHei", sans-serif;
+      overflow-wrap: anywhere;
+    }
+    h1, h2, h3 { color: var(--teal); line-height: 1.38; margin: 0; }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.375rem); }
+    h2 { font-size: 1.45rem; margin-block-end: .8rem; }
+    h3 { font-size: 1.125rem; }
+    p { margin: 0; }
+    p + p { margin-block-start: .85rem; }
+    a { color: #175c64; text-underline-offset: .18em; }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    [tabindex="-1"]:focus { outline: 3px solid var(--focus); outline-offset: 3px; }
+    [id] { scroll-margin-top: 1.4rem; }
+    .skip {
+      position: fixed; z-index: 3; inset: .75rem auto auto 1rem;
+      transform: translateY(-180%); padding: .6rem 1rem; background: var(--paper);
+    }
+    .skip:focus { transform: none; }
+    .layout { max-width: 53rem; margin: 1.5rem auto 3rem; }
+    article {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 1.25rem;
+      box-shadow: 0 .5rem 1.8rem rgb(27 58 44 / .07);
+    }
+    .hero { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 1.2rem 1.2rem 0 0; }
+    .title-block, .content { padding-inline: clamp(1.25rem, 6vw, 3.5rem); }
+    .title-block { padding-block: 1.65rem 1.6rem; }
+    .column-name { color: var(--teal); font-size: 1rem; font-weight: 700; margin-block-end: .5rem; }
+    .subtitle { color: var(--muted); font-size: 1.125rem; margin-block-start: .85rem; }
+    .couplet { color: var(--teal); border-inline-start: .2rem solid #75a99a; padding-inline-start: .8rem; font-size: 1.0625rem; }
+    .couplet span { display: block; }
+    .content { padding-block-end: 2.4rem; }
+    .box {
+      border: 1px solid var(--line); border-radius: .9rem; padding: clamp(.95rem, 3vw, 1.4rem);
+      box-shadow: 0 .15rem .55rem rgb(36 69 58 / .045);
+    }
+    .summary { background: var(--green); margin-block-end: 1.2rem; }
+    .summary ol { margin: 0; padding-inline-start: 1.4em; }
+    .summary li + li { margin-block-start: .65rem; }
+    details { border: 1px solid var(--line); border-radius: .8rem; background: var(--blue); }
+    summary { cursor: pointer; padding: .55rem .9rem; min-height: 44px; color: var(--teal); font-weight: 700; font-size: 1rem; }
+    .mobile-nav { margin-block-end: 1.45rem; }
+    .mobile-nav nav, .detail-body { padding: 0 .9rem .85rem; }
+    .detail-body { font-size: 1rem; }
+    nav ul { margin: 0; padding: 0; list-style: none; }
+    nav a { display: block; min-height: 44px; padding: .46rem .45rem; font-size: 1rem; }
+    .desktop-nav { display: none; }
+    .body-copy section { padding-block: 1.25rem; border-block-start: 1px solid var(--line); }
+    .body-copy section:first-child { border-block-start: 0; padding-block-start: .5rem; }
+    .body-copy details { margin-block-start: .9rem; }
+    .citation { display: inline-flex; min-inline-size: 1.25rem; justify-content: center; font-size: .9rem; }
+    .takeaway { background: var(--blue); color: var(--teal); font-weight: 700; margin-block-start: .45rem; }
+    .actions, .help, .article-footer { margin-block-start: 2rem; }
+    .actions h3 { margin-block-end: .35rem; }
+    .actions ol { padding-inline-start: 1.5em; margin: 0; }
+    .actions li { padding-inline-start: .25rem; margin-block-end: .9rem; }
+    .help { background: var(--yellow); border-color: #e4d5b6; }
+    .disclaimer { margin-block-start: 1.15rem; font-size: 1rem; color: var(--muted); }
+    .category { color: var(--muted); font-size: 1rem; margin-block-end: .85rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: .4rem .5rem; list-style: none; padding: 0; margin: 0 0 1.65rem; }
+    .tags li { margin: 0; color: var(--teal); background: var(--green); border-radius: .5rem; padding: .15rem .55rem; font-size: 1rem; }
+    .references { background: #f2f5ef; font-size: 1rem; }
+    .references ol { margin: .7rem 0 0; padding-inline-start: 1.4rem; }
+    .references li + li { margin-block-start: .8rem; }
+    .references li:target { outline: 2px solid #6a998b; border-radius: .2rem; }
+    .more { margin-block-start: .9rem; }
+    .more a { display: inline-block; min-height: 44px; padding-block: .35rem; }
+    @media (max-width: 56rem) {
+      .layout { width: calc(100% - 1.5rem); margin-block: .75rem 1.5rem; }
+    }
+    @media (max-width: 28rem) {
+      .layout { width: 100%; margin-block-start: 0; }
+      article { border-inline: 0; border-radius: 0; }
+      .hero { border-radius: 0; }
+    }
+    @media (min-width: 80rem) {
+      .layout {
+        position: relative; left: -7rem; max-width: min(53rem, calc(100% - 28.5rem));
+      }
+      .desktop-nav {
+        display: block; position: fixed; inset-block-start: 1.5rem;
+        left: min(calc(50% + 20.75rem), calc(100% - 13.75rem)); width: 12.25rem;
+        max-height: calc(100vh - 3rem); overflow: auto;
+        padding: .95rem; background: var(--paper);
+      }
+      .desktop-nav .nav-title { font-size: 1rem; color: var(--teal); font-weight: 700; padding-inline: .45rem; margin-block-end: .3rem; }
+      .mobile-nav { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#article-main">跳至文章內容</a>
+  <main class="layout" id="article-main" tabindex="-1">
+    <article aria-labelledby="article-title">
+      <header>
+        <img class="hero" src="teen-smartphone-attention.webp" width="1200" height="600" alt="青少年和媽媽坐在餐桌旁談手機怎麼用，桌上放著手機和翻開的作業本。">
+        <div class="title-block">
+          <p class="column-name">欣寧身心診所身心小語</p>
+          <h1 id="article-title">手機、平板會讓青少年更難專心嗎？幾歲適合給手機？</h1>
+          <p class="subtitle">看懂裝置使用與注意力不足過動症（ADHD）的研究，依聯絡需求、睡眠與使用習慣決定何時給第一支手機。</p>
+          <p class="couplet"><span>手機用途先說定</span><span>親子一起練暫停</span></p>
+        </div>
+      </header>
+      <div class="content">
+        <section class="summary box" aria-labelledby="summary-title">
+          <h2 id="summary-title">先掌握三個重點</h2>
+          <ol>
+            <li>頻繁查看手機或很難停用數位媒體，和注意力困難有關。研究仍在釐清因果，也要留意睡眠與原有的注意力問題。</li>
+            <li>寫作業時被通知打斷，是一時的分心。若在家、在學校都長期難以專心，而且影響生活，就值得做完整評估。</li>
+            <li>第一支智慧型手機沒有通用的安全年齡。可以先滿足聯絡與學習需求，再看孩子能否按約定停用、睡得夠，遇到網路問題願意求助。</li>
+          </ol>
+        </section>
+        <details class="mobile-nav">
+          <summary>段落導覽</summary>
+          <nav aria-label="段落導覽">
+            <ul>
+              <li><a href="#research">專注力研究</a></li>
+              <li><a href="#usage">手機和平板</a></li>
+              <li><a href="#age">幾歲可以給</a></li>
+              <li><a href="#readiness">怎麼看準備度</a></li>
+              <li><a href="#evaluation">何時評估</a></li>
+              <li><a href="#actions">三個做法</a></li>
+              <li><a href="#references">參考資料</a></li>
+            </ul>
+          </nav>
+        </details>
+        <div class="body-copy">
+          <section id="research" tabindex="-1">
+            <h2>手機用得多，會造成 ADHD 嗎？</h2>
+            <p>兒童和青少年的追蹤研究發現，數位媒體使用與注意力不足過動症（ADHD）的相關症狀，在追蹤中呈現雙向關聯。原本就容易分心或衝動的孩子，後來也較可能出現難以節制的使用情形。而一直想看、想停卻停不下來，和日後注意力或衝動症狀的關聯，比單看使用多久更一致。<sup><a class="citation" href="#ref-1" aria-label="參考資料 1">[1]</a></sup></p>
+            <p>另有一項針對十一到十八歲青少年的研究，直接記錄手機使用。上學時愈常查看手機的參與者，在需要抑制反應的測驗裡表現較差。這類測驗看的是能不能忍住不按下去，和上課一整節能不能維持專心是不同的問題。<sup><a class="citation" href="#ref-2" aria-label="參考資料 2">[2]</a></sup></p>
+            <p><strong>目前能確定的是兩者有關，因果方向仍待釐清。</strong> 比如有的孩子本來就比較難抗拒查看手機的衝動，也可能因為每次查看都打斷手邊的事，更難接回原本的思路。家長可以先留意孩子在什麼情況下被打斷，以及放下手機後能不能回到手邊的任務。<sup><a class="citation" href="#ref-1" aria-label="參考資料 1">[1]</a></sup><sup><a class="citation" href="#ref-2" aria-label="參考資料 2">[2]</a></sup></p>
+          </section>
+          <section id="usage" tabindex="-1">
+            <h2>把手機換成平板，會比較容易專心嗎？</h2>
+            <p>目前的研究很難單憑裝置種類判定哪一種對專注力更好。用平板讀學校指定的文章，和寫功課時一直切到群組訊息，是很不同的使用情境。可以看看孩子打開裝置要完成什麼、會被哪些通知打斷，以及使用時間有沒有擠掉睡眠或活動。<sup><a class="citation" href="#ref-1" aria-label="參考資料 1">[1]</a></sup><sup><a class="citation" href="#ref-3" aria-label="參考資料 3">[3]</a></sup></p>
+            <p>要交作業時，可以先在家裡共用平板，開啟需要的課程或閱讀內容，暫時關掉娛樂通知。孩子若有學習需要，可以保留朗讀、查字或提醒等輔助功能。看看任務能否順利完成，下次再一起調整。<sup><a class="citation" href="#ref-3" aria-label="參考資料 3">[3]</a></sup></p>
+          </section>
+          <section id="age" tabindex="-1">
+            <h2>第一支智慧型手機，幾歲適合給？</h2>
+            <p>目前沒有研究能訂出通用的安全年齡。若沒有急迫的聯絡需求，可以把<strong>升國中、約十二到十三歲</strong>當作家庭討論的時間點。若更早就有接送或通勤需求，可以先給只有通話和簡訊的手機。何時再加上網路、社群或遊戲功能，留到試用後一起決定。<sup><a class="citation" href="#ref-3" aria-label="參考資料 3">[3]</a></sup><sup><a class="citation" href="#ref-4" aria-label="參考資料 4">[4]</a></sup><sup><a class="citation" href="#ref-5" aria-label="參考資料 5">[5]</a></sup><sup><a class="citation" href="#ref-6" aria-label="參考資料 6">[6]</a></sup></p>
+            <p>美國一項大型研究發現，十二歲已有智慧型手機的青少年，較常睡不夠。在同一研究計畫的另一項追蹤中，約十三歲取得手機，也和約十四歲時睡眠不足有關。這提醒我們在給機前就先討論睡前手機放哪裡。研究主要評估睡眠等結果，無法據此推定 ADHD 的風險或適合給機的年齡。<sup><a class="citation" href="#ref-4" aria-label="參考資料 4">[4]</a></sup><sup><a class="citation" href="#ref-5" aria-label="參考資料 5">[5]</a></sup></p>
+            <details>
+              <summary>看兩項首支手機研究怎麼比較</summary>
+              <div class="detail-body">
+                <p>第一項分析納入一萬多名青少年，主要比較十二歲時已有和還沒有智慧型手機的人。另一項追蹤近兩千名原本還沒有手機的青少年，觀察接下來取得手機的人是否較常睡不夠。兩篇都來自同一個美國長期研究計畫。<sup><a class="citation" href="#ref-4" aria-label="參考資料 4">[4]</a></sup><sup><a class="citation" href="#ref-5" aria-label="參考資料 5">[5]</a></sup></p>
+                <p>兩項研究都沒有隨機安排孩子何時拿到手機。即使分析已考慮家庭背景等差異，仍可能有作息、學校安排或其他未完整測量的因素影響結果。因此，這些數據適合用來提醒家長觀察睡眠，還不足以預測某個孩子拿到手機後會怎樣。<sup><a class="citation" href="#ref-4" aria-label="參考資料 4">[4]</a></sup><sup><a class="citation" href="#ref-5" aria-label="參考資料 5">[5]</a></sup></p>
+                <p>第二項追蹤也發現，睡前把手機放在臥室外，和較少睡眠不足有關。對已經有手機的家庭，可以先記下幾天的上床、入睡和起床時間，再看看把手機移到房外充電後，早上是不是比較容易起床。<sup><a class="citation" href="#ref-5" aria-label="參考資料 5">[5]</a></sup></p>
+              </div>
+            </details>
+          </section>
+          <section id="readiness" tabindex="-1">
+            <h2>怎麼知道孩子準備好獨立用手機？</h2>
+            <p>可以先用共用裝置練習，再看三件事：孩子能否說出主要用途，能否在提醒下按約定收起來，以及遇到陌生訊息、同儕衝突或不舒服的內容時，是否知道要找誰幫忙。能做到其中幾項、仍需要大人提醒，就讓提醒和協助成為試用的一部分。<sup><a class="citation" href="#ref-6" aria-label="參考資料 6">[6]</a></sup></p>
+            <p>如果孩子已有 ADHD，先從目前做得到的安排開始。放學後只需回報到家，就先保留聯絡功能。需要查資料時，就一起約定何時打開、做完放回哪裡。如果開始晚睡、功課常被打斷，挑一件最困擾的事情調整，再回頭看是否有改善。<sup><a class="citation" href="#ref-3" aria-label="參考資料 3">[3]</a></sup><sup><a class="citation" href="#ref-6" aria-label="參考資料 6">[6]</a></sup></p>
+          </section>
+          <section id="evaluation" tabindex="-1">
+            <h2>什麼樣的分心值得進一步評估？</h2>
+            <p>如果注意力困難、衝動或坐不住的情況持續發生，在家裡和學校等不同場合都看得到，並影響學習、人際或生活，就適合安排專業評估。評估時也會了解睡眠、情緒和學習困難，並參考家長、老師和孩子描述的具體情況。<sup><a class="citation" href="#ref-7" aria-label="參考資料 7">[7]</a></sup></p>
+            <p>手機放遠後如果比較能完成作業，可以把這個做法留在日常，也可以把觀察帶去和專業人員討論。診斷仍需要把孩子從小到現在、不同場合的表現一起看。當孩子本來就在接受治療，也可以把作息、睡眠與手機使用的變化帶去回診討論。<sup><a class="citation" href="#ref-7" aria-label="參考資料 7">[7]</a></sup></p>
+          </section>
+          <aside class="takeaway box" aria-label="核心訊息">
+            <p>先讓裝置滿足眼前的需要，再依孩子維持作息、按約定停用和開口求助的情況，逐步增加使用自由。</p>
+          </aside>
+        </div>
+        <section class="actions" id="actions" tabindex="-1">
+          <h2>三個可以一起開始的具體做法</h2>
+          <ol>
+            <li>
+              <h3>先說出一個用途</h3>
+              <p>問孩子「如果今天有手機，你最需要用它做什麼？」如果一下說不清楚，就先用放學報平安這一個情境來談，看看通話或簡訊夠不夠用。</p>
+            </li>
+            <li>
+              <h3>先試一段少打擾的作業時間</h3>
+              <p>做一項功課時，把手機放到桌外並關掉非必要通知。若作業要用平板，就只開需要的頁面。覺得太難時，先試完成一題再看訊息。</p>
+            </li>
+            <li>
+              <h3>找一個全家都方便的充電處</h3>
+              <p>和孩子一起選臥室外的地方，睡前把手機放過去。若整週有難度，先試一個上學日前的晚上，隔天一起看看入睡和起床有沒有差別。</p>
+            </li>
+          </ol>
+        </section>
+        <section class="help box">
+          <h2>什麼時候可以預約評估？</h2>
+          <p>若分心、衝動或睡眠問題持續，且已影響上課、作業或家庭生活，可以預約兒科、兒童青少年精神科或身心科。就診時可帶上一兩個在家與在校的實例，以及最近的入睡和起床時間。</p>
+        </section>
+        <p class="disclaimer">本文提供一般健康資訊，不能取代醫師診斷、治療或個別化醫療建議。若症狀持續、惡化或影響日常生活，請尋求合格醫療專業人員評估。</p>
+        <footer class="article-footer">
+          <p class="category">分類｜數位心理健康</p>
+          <h2>主題標籤</h2>
+          <ul class="tags">
+            <li>#青少年專注力</li><li>#注意力不足過動症</li><li>#第一支手機</li><li>#平板使用</li><li>#數位使用習慣</li><li>#青少年睡眠</li><li>#家庭媒體規則</li>
+          </ul>
+          <section class="references box" id="references" tabindex="-1">
+            <h2>參考資料</h2>
+            <p>首支手機的準備度另引美國兒科醫學會無 DOI 的家長資源，ADHD 評估沿用該會的臨床指引。</p>
+            <ol>
+              <li id="ref-1" tabindex="-1">Thorell LB, Burén J, Ström Wiman J, Sandberg D, Nutley SB. Longitudinal associations between digital media use and ADHD symptoms in children and adolescents: a systematic literature review. Eur Child Adolesc Psychiatry. 2024;33(8):2503–2526. <a href="https://doi.org/10.1007/s00787-022-02130-3">DOI 10.1007/s00787-022-02130-3</a></li>
+              <li id="ref-2" tabindex="-1">Telzer EH, Burnell K. Smartphone use during school hours and association with cognitive control in youths aged 11 to 18 years. JAMA Netw Open. 2026;9(3):e261092. <a href="https://doi.org/10.1001/jamanetworkopen.2026.1092">DOI 10.1001/jamanetworkopen.2026.1092</a></li>
+              <li id="ref-3" tabindex="-1">Munzer T, Parga-Belinkie J, Milkovich LM, Tomopoulos S, Ajumobi T, Cross C, et al. Digital ecosystems, children, and adolescents: policy statement. Pediatrics. 2026;157(2):e2025075320. <a href="https://doi.org/10.1542/peds.2025-075320">DOI 10.1542/peds.2025-075320</a></li>
+              <li id="ref-4" tabindex="-1">Barzilay R, Pimentel SD, Tran KT, Visoki E, Pagliaccio D, Auerbach RP. Smartphone ownership, age of smartphone acquisition, and health outcomes in early adolescence. Pediatrics. 2026;157(1):e2025072941. <a href="https://doi.org/10.1542/peds.2025-072941">DOI 10.1542/peds.2025-072941</a></li>
+              <li id="ref-5" tabindex="-1">Bren Z, Tran KT, Visoki E, Waasdorp TE, Moore TM, Pimentel SD, et al. Smartphone acquisition and use at age 13 years and health outcomes at age 14 years. JAMA Pediatr. 2026;180(8):858–866. <a href="https://doi.org/10.1001/jamapediatrics.2026.2118">DOI 10.1001/jamapediatrics.2026.2118</a></li>
+              <li id="ref-6" tabindex="-1">Radesky J. Your child’s first phone: are they ready? [Internet]. Itasca (IL): American Academy of Pediatrics; 2026. <a href="https://www.healthychildren.org/English/family-life/Media/Pages/cell-phones-whats-the-right-age-to-start.aspx">美國兒科醫學會首支手機家長指南</a></li>
+              <li id="ref-7" tabindex="-1">Wolraich ML, Hagan JF Jr, Allan C, Chan E, Davison D, Earls M, et al. Clinical practice guideline for the diagnosis, evaluation, and treatment of attention-deficit/hyperactivity disorder in children and adolescents. Pediatrics. 2019;144(4):e20192528. <a href="https://doi.org/10.1542/peds.2019-2528">DOI 10.1542/peds.2019-2528</a></li>
+            </ol>
+          </section>
+          <p class="more"><a href="https://nazareth.elaiis.com/#edu-articles">延伸衛教資料</a></p>
+        </footer>
+      </div>
+    </article>
+  </main>
+  <nav class="desktop-nav box" aria-label="段落導覽">
+    <p class="nav-title">段落導覽</p>
+    <ul>
+      <li><a href="#research">專注力研究</a></li>
+      <li><a href="#usage">手機和平板</a></li>
+      <li><a href="#age">幾歲可以給</a></li>
+      <li><a href="#readiness">怎麼看準備度</a></li>
+      <li><a href="#evaluation">何時評估</a></li>
+      <li><a href="#actions">三個做法</a></li>
+      <li><a href="#references">參考資料</a></li>
+    </ul>
+  </nav>
+</body>
+</html>
