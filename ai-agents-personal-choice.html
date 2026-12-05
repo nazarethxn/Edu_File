@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="經常與 AI 對話或使用代理人時，讓人安心的回應未必符合自己的治療方向。了解如何留意反覆確認、檢查代理人權限、保護隱私，並與醫療專業人員討論重要的健康建議。">
+<title>AI 的建議讓人安心，就一定符合目前的治療目標嗎？｜欣寧身心診所身心小語</title>
+<style>
+:root{color-scheme:light;--ink:#273936;--heading:#125f5b;--muted:#516660;--paper:#faf9f3;--line:#c9dcd4;--focus:#9b4c06;--soft:#ecf5ef;--warm:#fff5e3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:18px;line-height:1.82}
+a{color:#126963;text-decoration-thickness:1.5px;text-underline-offset:.18em;overflow-wrap:anywhere}
+a:hover{color:#084540}
+a:focus,summary:focus{outline:3px solid var(--focus);outline-offset:4px;border-radius:3px}
+.skip{position:absolute;z-index:4;left:18px;top:-100px;background:#fff;color:#104e4a;padding:10px 14px;border:2px solid #104e4a}
+.skip:focus{top:12px}
+.shell{width:min(100% - 40px,850px);margin:0 auto}
+.hero{display:block;width:100%;max-width:100%;height:auto;border-radius:0 0 18px 18px}
+header{padding-bottom:18px}
+.eyebrow{margin:24px 0 8px;color:#326f67;font-size:16px;letter-spacing:.08em;font-weight:700}
+.category{display:inline-block;margin:0 0 12px;padding:2px 11px;border-radius:999px;background:#e1eee7;color:#215f53;font-size:16px;font-weight:700}
+h1,h2,h3{color:var(--heading);line-height:1.35;letter-spacing:.01em}
+h1{margin:0 0 15px;font-size:clamp(28px,4.5vw,34px)}
+.subtitle{font-size:20px;line-height:1.65;margin:0 0 17px;color:#3f5a55}
+.couplet{display:grid;gap:3px;margin:0;color:#326f67;font-size:18px;font-weight:650;line-height:1.6}
+main{padding-bottom:10px}
+h2{font-size:26px;margin:0 0 18px}
+h3{font-size:20px;margin:0 0 8px}
+p{margin:0 0 1em}
+section{scroll-margin-top:24px}
+.summary{background:#e9f3ed;border:1px solid #c8e1d2;border-radius:18px;padding:24px 26px;margin:4px 0 24px;box-shadow:0 6px 20px rgba(40,75,63,.05)}
+.summary h2{margin-bottom:12px;font-size:23px}
+.summary ol{padding-left:1.35em;margin:0}
+.summary li{padding-left:.15em;margin:.6em 0}
+details{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+summary{cursor:pointer;min-height:48px;padding:11px 16px;color:#125f5b;font-size:17px;font-weight:700;line-height:1.5}
+summary::marker{color:#327b6b}
+details .detail-content{padding:0 18px 13px}
+details p:last-child{margin-bottom:.4em}
+.mobile-toc{margin:0 0 36px}
+.toc-links{list-style:none;padding:0 16px 12px;margin:0}
+.toc-links li{margin:0}
+.toc-links a{display:block;padding:8px 2px;min-height:44px;line-height:1.5}
+.desktop-toc{display:none}
+.body-content section{margin:0 0 38px}
+.body-content p{margin:0 0 1.05em}
+.body-content strong{color:#174f47}
+sup{line-height:0;font-size:.8em}
+sup a{padding:3px 2px;font-weight:700}
+.context{background:#f3f8f6;margin:20px 0}
+.takeaway{border-left:5px solid #388976;background:#e8f4ed;border-radius:0 14px 14px 0;padding:20px 22px;margin:28px 0 42px;color:#214e42;font-weight:700}
+.actions{background:#fffaf0;border:1px solid #ebdfc2;border-radius:18px;padding:25px 26px;margin:0 0 38px;box-shadow:0 6px 18px rgba(83,72,38,.04)}
+.action+.action{border-top:1px solid #e8dec7;margin-top:18px;padding-top:19px}
+.action p{margin:0}
+.help{margin:0 0 36px}
+.notice{background:#fff4e7;border:1px solid #efdbc0;border-radius:12px;padding:16px 18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{background:#e5f0e9;border-radius:999px;padding:4px 11px;color:#255e52;font-size:16px}
+.refs{background:#f5f7f4;border:1px solid #d8e2db;border-radius:15px;padding:23px 25px;margin:34px 0}
+.refs h2{margin-bottom:8px}
+.refs ol{padding-left:1.5em;margin:0;font-size:16px;line-height:1.75;overflow-wrap:anywhere}
+.refs li{margin:0 0 16px;scroll-margin-top:25px}
+.refs li:last-child{margin-bottom:0}
+footer{border-top:1px solid #d7e2d9;padding:25px 0 44px;font-size:16px;color:var(--muted)}
+footer p{margin:0}
+@media(max-width:400px){.shell{width:calc(100% - 36px)}.summary,.actions,.refs{padding:20px 18px}h2{font-size:24px}.subtitle{font-size:18px}}
+@media(min-width:1280px){.shell{width:min(1120px,calc(100% - 48px))}.column{width:850px;max-width:calc(100% - 250px)}.mobile-toc{display:none}.desktop-toc{display:block;position:fixed;right:max(24px,calc((100vw - 1120px)/2));top:38px;width:200px;max-height:calc(100vh - 76px);overflow:auto;background:#f2f7f2;border:1px solid #d5e4da;border-radius:14px;padding:16px 15px;box-shadow:0 6px 18px rgba(45,80,67,.05)}.desktop-toc h2{font-size:17px;margin:0 0 8px}.desktop-toc .toc-links{padding:0}.desktop-toc a{font-size:16px;padding:7px 2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#article">跳至文章內容</a>
+<div class="shell">
+<div class="column">
+<header>
+  <img class="hero" src="ai-agents-personal-choice.webp" width="1200" height="600" alt="一名女子在家中參考筆電上的建議，並在紙上勾選自己的選項。">
+  <p class="eyebrow">欣寧身心診所身心小語</p>
+  <h1>AI 的建議讓人安心，就一定符合目前的治療目標嗎？</h1>
+  <p class="subtitle">當我們常和 AI 對話或讓它代辦事情，如何留意建議是否符合自己的治療方向。</p>
+  <p class="couplet"><span>過往習慣先回看</span><span>當下目標慢慢談</span></p>
+  <p class="category">分類：數位心理健康</p>
+</header>
+<main id="article" tabindex="-1">
+<article>
+  <section class="summary" aria-labelledby="summary-title">
+    <h2 id="summary-title">先掌握三個重點</h2>
+    <ol>
+      <li>經常和 AI 對話或使用代理人時，我們可能得到安慰、建議或代辦協助；這些回應不一定了解自己正在討論的治療目標。</li>
+      <li>暫時安心有其價值，但反覆獲得保證或延續舊習慣，在某些情況下可能與治療方向不同；這不代表每次尋求安慰都有害。</li>
+      <li>我們可以留意對話是否重複，請 AI 整理疑問，再與專業人員討論；涉及用藥、安全或隱私時，更需要謹慎查證。</li>
+    </ol>
+  </section>
+  <details class="mobile-toc">
+    <summary>段落導覽：展開查看文章內容</summary>
+    <nav aria-label="手機與平板文章導覽">
+      <ul class="toc-links">
+        <li><a href="#agent">AI 的回應與目標</a></li><li><a href="#goals">安心與治療方向</a></li><li><a href="#permissions">代理人的安排</a></li><li><a href="#health">治療建議怎麼看</a></li><li><a href="#future">讓協助貼近目標</a></li><li><a href="#actions">三個具體做法</a></li><li><a href="#support">何時尋求協助</a></li><li><a href="#references">參考資料</a></li>
+      </ul>
+    </nav>
+  </details>
+  <div class="body-content">
+    <section id="agent" aria-labelledby="agent-title">
+      <h2 id="agent-title">AI 的安慰為什麼需要再想一想？</h2>
+      <p>夜裡感到焦慮時，有人打開 AI 聊天，反覆問：「這樣真的沒問題嗎？」畫面很快出現溫和的回答，他暫時安心了一些；過了一會兒，同樣的擔心又浮現，於是再問一次。</p>
+      <p>這是日常情境的想像，也許有人會覺得熟悉。得到安慰與陪伴有其價值；如果我們正在與醫師或治療師討論如何面對困擾，也可以留意這樣的對話，是否符合自己想練習的方向。尚未接受治療的人，也可以觀察對話是否有助於面對生活中的問題。</p>
+      <p>AI 能依照輸入產生回應，卻不一定知道未說出口的處境，也可能不了解我們的治療計畫。<strong>回答聽起來貼心，並不能保證它符合個人的治療目標。</strong><sup><a href="#ref-1" aria-label="參考資料一">[1]</a></sup></p>
+    </section>
+    <section id="goals" aria-labelledby="goals-title">
+      <h2 id="goals-title">當下安心，可能與治療方向不同嗎？</h2>
+      <p>假設有人正與治療師商量，練習減少對同一件事反覆尋求保證。每當不安出現，他便問 AI，得到保證後稍微放鬆，接著又想再確認一次；這種互動可能與原本討論的練習方向不同。</p>
+      <p>這並不是說尋求安慰就是錯的，也不是要我們獨自忍受焦慮。每個人的狀況與治療目標都不同；什麼時候需要支持、如何練習，以及練習到哪一步，應依個人情況與專業人員討論。</p>
+      <p>一篇討論焦慮與強迫困擾的文獻提出，某些反覆互動可能延續反覆確認或迴避的模式。這是根據臨床觀察與既有研究提出的解釋架構，仍需進一步研究，不能推論每次使用 AI 都會使症狀惡化。<sup><a href="#ref-2" aria-label="參考資料二">[2]</a></sup></p>
+      <details class="context">
+        <summary>展開了解：這篇文獻提出什麼提醒？</summary>
+        <div class="detail-content"><p>作者討論的是一般用途的 AI 聊天工具，並以焦慮和強迫困擾為例，說明反覆尋求確定答案可能出現的風險。這篇文章提出一個概念架構，並非追蹤所有使用者的實驗，也無法預測個人的治療結果。</p><p>專為特定情境設計、經過研究的數位治療工具，與一般聊天工具可能不同；適不適合使用，仍要看工具本身、個人需要及專業評估。</p></div>
+      </details>
+    </section>
+    <section id="permissions" aria-labelledby="permissions-title">
+      <h2 id="permissions-title">AI 代理人的安排也可能偏離目標嗎？</h2>
+      <p>除了回答問題，有些 AI 代理人可以依授權安排或執行任務。想像一個人正想減少飲酒，購物系統卻根據過往紀錄推薦酒品，或在已有相關授權時自動重新訂購；方便補貨的安排，可能不符合他現在的選擇。</p>
+      <p>如果習慣讓代理人處理事情，我們可以查看它使用了哪些紀錄、取得哪些權限，以及重要動作能否先經過確認。各工具的功能與設定不同；若無法確認是否會自動執行，就先不要給予該項授權。工具允許時，也可以撤回已不需要的權限。</p>
+      <p>生活目標和治療方向都可能隨時間改變，過往的點選與購買紀錄，未必代表現在的決定。定期看看系統的建議與自己目前的需要是否相符，能幫助我們重新選擇想保留的協助。</p>
+    </section>
+    <section id="health" aria-labelledby="health-title">
+      <h2 id="health-title">遇到健康或治療建議，要怎麼看？</h2>
+      <p>AI 可以幫忙整理看診時想問的問題，回答流暢卻不等於正確或適合個人。一項由醫師評閱民眾健康提問的研究發現，受測聊天工具的部分回答可能不安全；結果也會隨工具、問題與評估方式而異。<sup><a href="#ref-3" aria-label="參考資料三">[3]</a></sup></p>
+      <p>涉及診斷、用藥與治療選擇時，可把不確定的回答帶去與合格醫療專業人員討論；不要依 AI 的回答自行停藥、換藥或調整劑量。若出現自傷或傷人迫切危險，<strong>請立即尋求醫療協助</strong>，不要等待系統回覆。</p>
+      <p>輸入內容前，也可先想一想哪些資訊真的必要。姓名、身分證字號、聯絡方式與詳細病歷等敏感資料應謹慎提供；先查看服務的資料使用方式與隱私設定，也可以用不含可辨識身分的方式描述問題。</p>
+    </section>
+    <section id="future" aria-labelledby="future-title">
+      <h2 id="future-title">怎麼讓 AI 的協助更貼近自己的目標？</h2>
+      <p>我們可以告訴 AI 想得到什麼協助，例如先整理問題、列出可與治療師討論的重點，而非替我們決定治療方式。即使事先說明，系統仍可能誤解或沒有遵守，因此重要建議需要再核對。</p>
+      <p>使用工具時，不必為了得到回答而透露診斷或完整病史。也可以先只記下想問的問題，留待看診時討論；若目前沒有治療計畫，就從自己在意的生活目標與可信任的支持開始。</p>
+      <p>原始期刊文章也提出未來工具的構想：讓使用者設定可修改的目標與界線，協助檢視其他代理人的行動。這仍是設計提案，並非已證實有效的治療；新增工具也可能集中敏感資料，增加隱私與依賴風險。<sup><a href="#ref-1" aria-label="參考資料一">[1]</a></sup></p>
+    </section>
+    <div class="takeaway">AI 的回答可以成為討論的起點；自己的目標與專業討論，仍需要被放進決定裡。</div>
+  </div>
+  <section id="actions" class="actions" aria-labelledby="actions-title">
+    <h2 id="actions-title">三個可以一起開始的具體做法</h2>
+    <div class="action"><h3>留意反覆問的問題</h3><p>下次想再次向 AI 確認時，先看看是不是剛才已問過相近的問題；若不容易記住，只需記下一個主題，之後再與專業人員討論。</p></div>
+    <div class="action"><h3>請 AI 整理疑問</h3><p>可以說：「請幫我整理問題，列出我能與治療師討論的重點，不要替我修改治療計畫。」不必輸入姓名或詳細病歷；也要留意 AI 未必完全遵守指令。</p></div>
+    <div class="action"><h3>把一則建議帶去討論</h3><p>記下最在意的一句 AI 回答，與醫師或治療師核對；不想展示完整對話時，只需帶著一個問題：「這和我目前討論的方向一致嗎？」</p></div>
+  </section>
+  <section id="support" class="help" aria-labelledby="support-title">
+    <h2 id="support-title">什麼時候需要尋求協助？</h2>
+    <p>如果焦慮、情緒困擾或反覆確認已持續影響睡眠、工作、人際或日常生活，可以預約身心科、精神科或合格心理專業人員，一起評估適合的支持方式。</p>
+    <p class="notice">若有迫切自傷或傷人危險，或無法確保自身安全，請立即尋求醫療協助，並請身邊可信任的人陪同。</p>
+    <p>本文提供一般健康資訊，不能取代醫師診斷、治療或個別化醫療建議。若症狀持續、惡化或影響日常生活，請尋求合格醫療專業人員評估。</p>
+  </section>
+  <section aria-labelledby="tags-title">
+    <h2 id="tags-title">主題標籤</h2>
+    <ul class="tags"><li>#人工智慧對話</li><li>#人工智慧代理人</li><li>#治療目標</li><li>#反覆確認</li><li>#數位隱私</li><li>#醫病共同決策</li><li>#數位使用習慣</li></ul>
+  </section>
+  <section id="references" class="refs" aria-labelledby="references-title">
+    <h2 id="references-title">參考資料</h2>
+    <ol>
+      <li id="ref-1">Gorelik AJ, Bogdan R, Bullis JR. Protecting individual agency in an ecosystem of artificial intelligence agents. JAMA Psychiatry. Published online December 2, 2026. <a href="https://doi.org/10.1001/jamapsychiatry.2026.4064">doi:10.1001/jamapsychiatry.2026.4064</a>.</li>
+      <li id="ref-2">Golden A, Aboujaoude E. A transdiagnostic model for how general purpose AI chatbots can perpetuate OCD and anxiety disorders. NPJ Digit Med. 2026;9(1):343. <a href="https://doi.org/10.1038/s41746-026-02531-7">doi:10.1038/s41746-026-02531-7</a>.</li>
+      <li id="ref-3">Draelos RL, Afreen S, Blasko B, Brazile TL, Chase N, Desai DP, et al. Large language models provide unsafe answers to patient-posed medical questions. NPJ Digit Med. 2026;9(1):241. <a href="https://doi.org/10.1038/s41746-026-02428-5">doi:10.1038/s41746-026-02428-5</a>.</li>
+    </ol>
+  </section>
+</article>
+</main>
+<footer><p><a href="https://nazareth.elaiis.com/#edu-articles">延伸衛教資料</a></p></footer>
+</div>
+<aside class="desktop-toc">
+  <nav aria-label="桌面文章導覽">
+    <h2>段落導覽</h2>
+    <ul class="toc-links">
+      <li><a href="#agent">AI 的回應與目標</a></li><li><a href="#goals">安心與治療方向</a></li><li><a href="#permissions">代理人的安排</a></li><li><a href="#health">治療建議怎麼看</a></li><li><a href="#future">讓協助貼近目標</a></li><li><a href="#actions">三個具體做法</a></li><li><a href="#support">何時尋求協助</a></li><li><a href="#references">參考資料</a></li>
+    </ul>
+  </nav>
+</aside>
+</div>
+</body>
+</html>
